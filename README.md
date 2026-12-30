@@ -5,10 +5,11 @@ This plugin connects Claude to [NotePlan](https://noteplan.co), the markdown pla
 ## What is in the plugin
 
 - **The NotePlan connector** (`.mcp.json`): the remote MCP server `https://mcp.noteplan.co/mcp`. It runs on NotePlan's server, so your Mac does not need to be on.
-- **Three skills** that tell Claude how to work with NotePlan:
+- **Four skills** that tell Claude how to work with NotePlan:
   - `plan-my-day`: today's open tasks as a checklist, plus the tasks of the week, and a proposed order for the day.
   - `review-tasks`: a weekly review, or the tasks of a project note, and moving many tasks to new dates.
   - `capture-to-noteplan`: add a task, a bullet, meeting notes or a summary of the chat to the correct note.
+  - `save-to-wiki`: save the decisions, research and how-tos of a chat as wiki notes, one note per topic, or start a wiki.
 
 ## What you need
 
@@ -25,6 +26,7 @@ When Claude first uses the connector, a NotePlan page opens. Choose **Sign in wi
 - "Check off the tasks I finished today in NotePlan."
 - "Review my tasks of this week and move the open ones to next week."
 - "Save a summary of this chat as a new note in NotePlan."
+- "Save what we decided to my wiki in NotePlan."
 
 ## Your data
 
