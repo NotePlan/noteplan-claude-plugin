@@ -5,7 +5,7 @@ description: Save what this chat produced as wiki notes in NotePlan, or start a 
 
 # Save to the wiki in NotePlan
 
-The wiki is a set of normal NotePlan notes, one topic per note. The user reads them in NotePlan, and later chats read them too, so knowledge does not get lost when a chat ends.
+The wiki is a set of normal NotePlan notes, one topic per note. The notes belong to the user, who reads and edits them in NotePlan and can ask about them in any later chat.
 
 ## Save the result of a chat
 
