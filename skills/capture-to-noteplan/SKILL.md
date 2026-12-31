@@ -17,6 +17,7 @@ description: Save something to NotePlan. Use when the user wants to add a task, 
 
 - Task: `* Call Anna`
 - Checklist item: `+ Passport`
+- Sub-task (a line indented with a tab under a task): a checklist item, `+ Book the flight`. Use `* ` there only when the user asks for tasks.
 - Bullet: `- A point`
 - Quote: `> Text`
 - Heading: `## Title`
@@ -31,4 +32,4 @@ Write tasks as short actions that start with a verb. One task per line.
 - Tell the user which note you wrote to. If the user wants to see the result, call `show_note` for that note.
 - Do not create a note that exists. `create_note` fails if the title exists in the folder: append to the note in that case.
 - `replace_in_note` changes existing text and can remove it. Use it only when the user asks to change text, read the note with `get_note` first, and copy `oldText` exactly.
-- Images and file attachments cannot be added.
+- Image or file: use `add_attachment` with the note's `filename` or `date`.

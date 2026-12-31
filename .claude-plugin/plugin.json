@@ -1,7 +1,7 @@
 {
   "name": "noteplan",
   "displayName": "NotePlan",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Read, search and edit your NotePlan notes, and manage your tasks: list them, check them off, reschedule them and plan your day.",
   "author": {
     "name": "NotePlan LLC",
@@ -19,7 +19,7 @@
     "daily notes",
     "calendar"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://help.noteplan.co",
   "privacyPolicyUrl": "https://noteplan.co/privacy",
   "termsOfServiceUrl": "https://noteplan.co/terms",

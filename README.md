@@ -4,7 +4,7 @@ This plugin connects Claude to [NotePlan](https://noteplan.co), the markdown pla
 
 ## What is in the plugin
 
-- **The NotePlan connector** (`.mcp.json`): the remote MCP server `https://mcp.noteplan.co/mcp`. It runs on NotePlan's server, so your Mac does not need to be on.
+- **The NotePlan connector**: the remote MCP server `https://mcp.noteplan.co/mcp`. It runs on NotePlan's server, so your Mac does not need to be on.
 - **Four skills** that tell Claude how to work with NotePlan:
   - `plan-my-day`: today's open tasks as a checklist, plus the tasks of the week, and a proposed order for the day.
   - `review-tasks`: a weekly review, or the tasks of a project note, and moving many tasks to new dates.
@@ -30,7 +30,7 @@ When Claude first uses the connector, a NotePlan page opens. Choose **Sign in wi
 
 ## Your data
 
-The plugin itself sends nothing. The connector sends the tool requests of Claude (for example a note name, a date or the text to add) to `mcp.noteplan.co`, which reads and writes your notes in your iCloud database or in your Space. The server does not store your notes on disk. It keeps your sign-in session in encrypted form and logs which tool ran, never your note text. Every change syncs to NotePlan on all your devices, and removed notes go to the NotePlan Trash.
+The plugin itself sends nothing. The connector sends the tool requests of Claude (for example a note name, a date, the text to add or a file to attach) to `mcp.noteplan.co`, which reads and writes your notes in your iCloud database or in your Space. The server does not store your notes on disk. It keeps your sign-in session in encrypted form and logs which tool ran, never your note text. Every change syncs to NotePlan on all your devices, and removed notes go to the NotePlan Trash.
 
 Privacy policy: https://noteplan.co/privacy (section "Remote AI Connector").
 
